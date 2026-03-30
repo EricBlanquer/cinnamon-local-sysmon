@@ -1,0 +1,7 @@
+{
+  "uuid": "local-sysmon@eric.blanquer",
+  "name": "Local System Monitor",
+  "description": "Monitor CPU and RAM usage of the local machine",
+  "version": "1.0",
+  "cinnamon-version": ["5.0"]
+}

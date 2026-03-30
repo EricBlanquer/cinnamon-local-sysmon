@@ -1,0 +1,63 @@
+{
+  "label": {
+    "type": "entry",
+    "default": "",
+    "description": "Label displayed in the panel"
+  },
+  "updateInterval": {
+    "type": "spinbutton",
+    "default": 5,
+    "min": 1,
+    "max": 120,
+    "step": 1,
+    "units": "seconds",
+    "description": "Update Interval:"
+  },
+  "cpuColor": {
+    "type": "colorchooser",
+    "default": "rgb(51,153,255)",
+    "description": "CPU graph color"
+  },
+  "memColor": {
+    "type": "colorchooser",
+    "default": "rgb(51,204,102)",
+    "description": "Memory graph color"
+  },
+  "tempColor": {
+    "type": "colorchooser",
+    "default": "rgb(255,80,80)",
+    "description": "Temperature graph color"
+  },
+  "thermalZone": {
+    "type": "entry",
+    "default": "",
+    "description": "Thermal zone name (empty = auto-detect CPU)"
+  },
+  "cpuGraphWidth": {
+    "type": "spinbutton",
+    "default": 40,
+    "min": 0,
+    "max": 200,
+    "step": 5,
+    "units": "px",
+    "description": "CPU graph width:"
+  },
+  "memGraphWidth": {
+    "type": "spinbutton",
+    "default": 40,
+    "min": 0,
+    "max": 200,
+    "step": 5,
+    "units": "px",
+    "description": "Memory graph width:"
+  },
+  "tempGraphWidth": {
+    "type": "spinbutton",
+    "default": 40,
+    "min": 0,
+    "max": 200,
+    "step": 5,
+    "units": "px",
+    "description": "Temperature graph width:"
+  }
+}
